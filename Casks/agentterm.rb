@@ -1,11 +1,11 @@
 cask "agentterm" do
-  version "0.15.1"
-  sha256 "a65892795b2ed65448aad6c62e3e2ba2b5d24f4e12533e5ec3af9554c4dacfc3"
+  version "0.15.2"
+  sha256 "246f7c1ed5e5a063981b12a9543314cce7ee6b1972cd68d9720f9d02420dd4c0"
 
   url "https://github.com/Bitfaring/AgentTerm/releases/download/v#{version}/AgentTerm-#{version}.dmg"
   name "AgentTerm"
   desc "Terminal for coding agents, with an iPhone remote"
-  homepage "https://bitfaring.com/products/agentterm/"
+  homepage "https://github.com/Bitfaring/AgentTerm"
 
   depends_on arch: :arm64
   depends_on macos: :sonoma
