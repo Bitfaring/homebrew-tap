@@ -1,6 +1,6 @@
 cask "deskhub" do
-  version "9.4.2"
-  sha256 "31d67292515efb2b71492dbfb3969557abc6c3763318acdd3370e9a3695c5632"
+  version "9.5.0"
+  sha256 "ee6e8f9221176b1cad70a8be077721ce3ca2f8b4c2fecbe8335f7154e2637b38"
 
   url "https://github.com/Bitfaring/Deskhub/releases/download/v#{version}/deskhub-v#{version}-macos.dmg"
   name "Deskhub"
