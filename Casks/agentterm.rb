@@ -1,6 +1,6 @@
 cask "agentterm" do
-  version "0.16.0-beta.2"
-  sha256 "adb5ead2578b08abe36ce34be425a82bf37ebf5035be837cf7a35640995aa1f9"
+  version "0.16.0-beta.3"
+  sha256 "2144a56a7df95ae64cd3303dc34d84a5d9e25b77646da4da50a3d72acdcc86b2"
 
   url "https://github.com/Bitfaring/AgentTerm/releases/download/v#{version}/AgentTerm-#{version}.dmg"
   name "AgentTerm"
